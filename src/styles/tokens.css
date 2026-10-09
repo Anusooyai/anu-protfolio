@@ -1,0 +1,48 @@
+:root {
+  /* Colors */
+  --bg-base: #FAF9F6; /* Soft warm cream */
+  --surface: #FFFFFF;
+  --text-main: #2D2B2A; /* Charcoal */
+  --text-muted: #6B6866;
+  --accent-primary: #DFA8B0; /* Soft blush pink */
+  --accent-secondary: #B36A78; /* Deeper rose */
+  --border-light: #F0E5E7;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-accent: 'Caveat', cursive;
+
+  /* Spacing Scale */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+  --space-128: 128px;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(20px, 5vw, 64px);
+  --header-h: 80px;
+  --nav-height: var(--header-h);
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 32px;
+  --radius-full: 9999px;
+  
+  --shadow-sm: 0 4px 12px rgba(45, 43, 42, 0.04);
+  --shadow-md: 0 12px 32px rgba(45, 43, 42, 0.06);
+  --shadow-hover: 0 16px 40px rgba(45, 43, 42, 0.1);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease-out;
+}

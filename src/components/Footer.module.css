@@ -1,0 +1,109 @@
+.footer {
+  background-color: var(--surface);
+  padding: var(--space-96) 0 clamp(64px, 10vw, var(--space-96));
+  border-top: 1px solid var(--border-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.decorLily {
+  position: absolute;
+  top: 20px;
+  right: 15%;
+  width: clamp(70px, 10vw, 120px);
+  z-index: 0;
+  transform: rotate(-15deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .decorLily {
+    animation: gentle-sway 6s ease-in-out infinite;
+  }
+}
+
+.footerInner {
+  margin-bottom: var(--space-64);
+}
+
+.message {
+  margin-bottom: var(--space-24);
+}
+
+.emailLink {
+  display: inline-block;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--accent-secondary);
+  border-bottom: 1px solid transparent;
+}
+
+.emailLink:hover, .emailLink:focus-visible {
+  border-bottom-color: var(--accent-secondary);
+}
+
+.socialLinks {
+  display: flex;
+  gap: var(--space-24);
+  justify-content: flex-start;
+}
+
+@media (min-width: 768px) {
+  .socialLinks {
+    justify-content: flex-end;
+  }
+}
+
+.socialLinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  transition: all var(--transition-fast);
+}
+
+.socialLinks a:hover, .socialLinks a:focus-visible {
+  background-color: var(--accent-primary);
+  color: var(--surface);
+  transform: translateY(-4px);
+}
+
+.bottomBar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-16);
+  padding-top: var(--space-32);
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+@media (min-width: 768px) {
+  .bottomBar {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.backToTop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: none;
+  border: 1px solid var(--border-light);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.backToTop:hover, .backToTop:focus-visible {
+  background-color: var(--border-light);
+}

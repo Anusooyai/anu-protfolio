@@ -1,0 +1,105 @@
+.educationSection {
+  position: relative;
+}
+
+.decorStars {
+  position: absolute;
+  top: clamp(8px, 2vh, 24px);
+  right: 0;
+  width: clamp(72px, 8vw, 120px);
+  height: auto;
+  z-index: -1;
+  opacity: 0.3;
+}
+
+@media (max-width: 767px) {
+  .decorStars {
+    display: none;
+  }
+}
+
+.educationGrid {
+  position: relative;
+  z-index: 1;
+}
+
+.subheading {
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: var(--space-32);
+}
+
+.timeline {
+  position: relative;
+  padding-left: var(--space-24);
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 3px;
+  width: 2px;
+  background-color: var(--border-light);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: var(--space-32);
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+}
+
+.timelineDot {
+  position: absolute;
+  left: calc(-24px - 4px);
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--accent-primary);
+  border: 2px solid var(--bg-base);
+  box-sizing: content-box;
+}
+
+.timelineContent h4 {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: var(--space-4);
+}
+
+.institution {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--text-main);
+  margin-bottom: var(--space-4);
+}
+
+.period {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-8);
+}
+
+.details {
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.certCard h4 {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: var(--space-4);
+}
+
+.issuer {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,81 @@
+.aboutSection {
+  position: relative;
+}
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+  margin-top: var(--space-48);
+}
+
+.textColumn {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--text-main);
+}
+
+.textColumn p {
+  max-width: 60ch;
+  margin-bottom: 20px;
+}
+
+.illustrationCard {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 4/5;
+  background-color: var(--border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.blob {
+  position: absolute;
+  top: 50%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  width: 250px;
+  height: 250px;
+  background-color: var(--surface);
+  border-radius: 50% 50% 50% 50% / 60% 40% 60% 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.blobText {
+  font-family: var(--font-accent);
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  color: var(--accent-secondary);
+  text-align: center;
+  line-height: 1.1;
+}
+
+.telephone {
+  position: absolute;
+  top: 10%;
+  right: -5%;
+  width: 200px;
+  height: auto;
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 959px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .illustrationCard {
+    max-width: 360px;
+    grid-row: 2;
+  }
+  
+  .textColumn {
+    grid-row: 1;
+  }
+}

@@ -1,0 +1,75 @@
+.projectsSection {
+  position: relative;
+}
+
+.projectsGrid {
+  position: relative;
+  z-index: 1;
+}
+
+.projectCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.projectContent {
+  flex: 1;
+}
+
+.projectContent h3 {
+  margin-bottom: var(--space-12);
+}
+
+.description {
+  margin-bottom: var(--space-16);
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.details {
+  font-size: 0.875rem;
+  margin-bottom: var(--space-8);
+}
+
+.details strong {
+  color: var(--text-main);
+}
+
+.projectFooter {
+  margin-top: auto;
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: var(--space-8);
+  min-height: 52px; /* Fits two rows of chips to ensure divider alignment */
+}
+
+.tag {
+  font-size: 0.75rem;
+  background-color: var(--accent-primary);
+  color: var(--text-main);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+}
+
+.links {
+  display: flex;
+  gap: var(--space-16);
+}
+
+.links a {
+  color: var(--text-muted);
+}
+
+.links a:hover, .links a:focus-visible {
+  color: var(--accent-secondary);
+}

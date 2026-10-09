@@ -1,0 +1,4 @@
+.section {
+  scroll-margin-top: var(--nav-height);
+  position: relative;
+}
