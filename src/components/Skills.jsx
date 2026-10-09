@@ -2,13 +2,14 @@ import { content } from '../data/content';
 import { Section } from './ui/Section';
 import { Card } from './ui/Card';
 import styles from './Skills.module.css';
+import dogImg from '../assets/digidog.jpeg';
 
 export function Skills() {
   const { skills } = content;
 
   const dogDecor = (
     <div data-decor="dog" className={styles.decorDog} aria-hidden="true">
-      <img src="/src/assets/digidog.jpeg" alt="" />
+      <img src={dogImg} alt="" />
     </div>
   );
 

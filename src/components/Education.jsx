@@ -2,13 +2,14 @@ import { content } from '../data/content';
 import { Section } from './ui/Section';
 import { Card } from './ui/Card';
 import styles from './Education.module.css';
+import starsImg from '../assets/stars.png';
 
 export function Education() {
   const { education } = content;
 
   const starsDecor = (
     <div data-decor="stars" className={styles.decorStars} aria-hidden="true">
-      <img src="/src/assets/stars.png" alt="" />
+      <img src={starsImg} alt="" />
     </div>
   );
 

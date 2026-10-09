@@ -1,10 +1,12 @@
+import profileImg from '../assets/profile.jpg';
+
 export const content = {
   hero: {
     headline: "Building thoughtful solutions with code and AI.",
     intro: "Hi, I'm Anu, an MCA student specializing in Generative AI. I'm developing my skills in software development and AI to turn ideas into practical, user-friendly solutions. I enjoy learning by building, solving problems, and exploring how technology can make everyday work easier.",
     primaryButton: { label: "Explore My Projects ↘", href: "#projects" },
     secondaryButton: { label: "About Me", href: "#about" },
-    image: "/src/assets/hero.jpg",
+    image: profileImg,
     imageAlt: "Anu - Software Developer",
   },
   about: {

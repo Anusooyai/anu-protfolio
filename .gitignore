@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+inspo
+mypics
+*.pdf
+*.py

@@ -1,6 +1,8 @@
 import { content } from '../data/content';
 import { Button } from './ui/Button';
 import styles from './Hero.module.css';
+import lilyImg from '../assets/lily.png';
+import catImg from '../assets/cat.cutout.png';
 
 export function Hero() {
   const { hero } = content;
@@ -9,7 +11,7 @@ export function Hero() {
     <section className={`section ${styles.hero}`} aria-label="Introduction">
       <div className={`container ${styles.heroGrid} ${styles.heroInner}`}>
         <div data-decor="lily" aria-hidden="true" className={styles.decorLily}>
-          <img src="/src/assets/lily.png" alt="" />
+          <img src={lilyImg} alt="" />
         </div>
         
         <div className={`${styles.textContent} reveal`}>
@@ -29,7 +31,7 @@ export function Hero() {
 
         <div className={`${styles.imageWrapper} reveal delay-200`}>
           <div data-decor="cat" aria-hidden="true" className={styles.decorCat}>
-            <img src="/src/assets/cat.cutout.png" alt="" />
+            <img src={catImg} alt="" />
           </div>
           <div className={styles.imageDecoration}></div>
           <div className={styles.imageContainer}>

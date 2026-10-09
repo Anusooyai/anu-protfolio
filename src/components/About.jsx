@@ -1,6 +1,7 @@
 import { content } from '../data/content';
 import { Section } from './ui/Section';
 import styles from './About.module.css';
+import phoneImg from '../assets/hellophone.jpeg';
 
 export function About() {
   const { about } = content;
@@ -14,7 +15,7 @@ export function About() {
             <span className={styles.blobText}>Creative &<br/>Driven</span>
           </div>
           <img 
-            src="/src/assets/hellophone.jpeg" 
+            src={phoneImg} 
             alt="Decorative telephone" 
             className={styles.telephone}
             aria-hidden="true" 

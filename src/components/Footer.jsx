@@ -2,6 +2,7 @@ import { content } from '../data/content';
 import { Mail, ArrowUp } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './ui/SocialIcons';
 import styles from './Footer.module.css';
+import lilyImg from '../assets/lily.png';
 
 export function Footer() {
   const { contact } = content;
@@ -15,7 +16,7 @@ export function Footer() {
     <footer id="contact" className={styles.footer}>
       <div className="container">
         <div data-decor="lily" aria-hidden="true" className={styles.decorLily}>
-          <img src="/src/assets/lily.png" alt="" />
+          <img src={lilyImg} alt="" />
         </div>
         <div className={`grid md:grid-cols-2 gap-48 items-center ${styles.footerInner}`}>
           
